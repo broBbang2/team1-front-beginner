@@ -2,6 +2,26 @@
 
 코드잇 초급 프로젝트 '공부의 숲'(풀스택 10기 - 3팀)의 프론트엔드 레포지토리입니다.
 
+![React](https://img.shields.io/badge/React-19.2.0-61DAFB?logo=react&logoColor=black)
+![React Router](https://img.shields.io/badge/React_Router-v7-CA4245?logo=reactrouter&logoColor=white)
+![CRA](https://img.shields.io/badge/Create_React_App-09D3AC?logo=createreactapp&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?logo=eslint&logoColor=white)
+
+## 목차
+
+1. [프로젝트 개요](#-1-프로젝트-개요-overview)
+2. [기술 스택](#️-2-기술-스택-tech-stack)
+3. [프로젝트 구조](#️-3-프로젝트-구조-project-structure)
+4. [라우팅 구조](#️-4-라우팅-구조-routing-structure)
+5. [API 연동](#-5-api-연동-api-integration)
+6. [시작하기](#-6-시작하기-getting-started)
+7. [주요 기능](#-7-주요-기능-features)
+8. [협업 및 기여](#-8-협업-및-기여-contribution)
+9. [주요 담당자](#-9-주요-담당자)
+10. [추가 정보](#-10-추가-정보)
+
+---
+
 ## 🌟 1. 프로젝트 개요 (Overview)
 
 저희 서비스는 사용자가 자신만의 스터디를 만들고, 수행하고 싶은 습관을 기록하며, 집중 타이머를 통해 포인트를 획득하는 플랫폼입니다.
@@ -28,7 +48,7 @@
 
 프론트엔드는 **컴포넌트 기반 아키텍처 (Component-Based Architecture)**를 기반으로 구축되어, 재사용성과 유지보수성을 높였습니다.
 
-```
+```text
 src/
 ├── components/          # 재사용 가능한 컴포넌트
 │   ├── Atoms/           # 기본 UI 컴포넌트 (Button, Chip, Modal 등)
@@ -220,7 +240,6 @@ GitHub Flow를 따르며, 기능별 브랜치에서 작업 후 PR을 통해 코�
 - **Desktop**: 1920px ~ 1201px
 - **Tablet**: 1200px ~ 601px
 - **Mobile**: 600px ~ 375px
-
 
 ### 10.2. 향후 개선 사항
 
